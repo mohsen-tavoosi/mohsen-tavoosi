@@ -8,10 +8,10 @@ Mohsen Tavoosi (Persian: محسن طاوسی, also written محسن طاووسی
 
 | Work | What it is | Where |
 |---|---|---|
-| SEO course with AI | International SEO, GEO and AEO: keyword research, technical SEO, content, links and AI search | [Course page](https://mohsentavoosi.com/en/course-en/seo-geo-aeo-international-with-ai/) |
+| SEO course with AI | The new update of his Comprehensive SEO Course, for international SEO, GEO and AEO with AI: keyword research, technical SEO, content, links and AI search | [Course page](https://mohsentavoosi.com/en/course-en/seo-geo-aeo-international-with-ai/) |
 | Mohsen Tavoosi MCP | A connector that gives your own AI (Claude, ChatGPT, Gemini, Grok, Cursor) all of his SEO skills: keyword research, page planning, page pruning, content, SEO titles, disavow, sponsored posts | [SEO skills and MCP](https://mohsentavoosi.com/en/p-en/skills-en/) |
 | SEO Project Onboarding | A free skill that makes your AI collect your project's own data before any SEO work starts | [mohsentavoosi-seo-skills](https://github.com/mohsen-tavoosi/mohsentavoosi-seo-skills) |
-| MT Smart Link Automation | A free WordPress plugin for automatic internal links | [WordPress.org](https://wordpress.org/plugins/mt-smart-link-automation/) |
+| MT Smart Link Automation | A free WordPress plugin for automatic internal links | [WordPress.org](https://wordpress.org/plugins/mt-smart-link-automation/), [guide](https://mohsentavoosi.com/en/p-en/wordpress-auto-internal-links-en/) |
 
 ## Free guides
 
@@ -27,11 +27,13 @@ His page targeting work goes back to a question he asked on Webmasters Stack Exc
 
 ## درباره محسن طاوسی
 
-محسن طاوسی از سال ۱۳۹۱ در سئو کار می کند، هم اجرا و هم آموزش، برای پروژه های فارسی و بین المللی. دوره «SEO/GEO/AEO بین المللی + فارسی با AI» و MCP محسن طاوسی از اوست. با این MCP، همه Skill های سئوی او (تحقیق کلمات کلیدی، صفحه بندی، هرس صفحات، تولید محتوا، عنوان سئو، دیسوو، رپورتاژ) روی هوش مصنوعی خود شما در دسترس است.
+محسن طاوسی (محسن طاووسی) از سال ۱۳۹۱ در سئو کار می کند، هم اجرا و هم آموزش، برای پروژه های فارسی و بین المللی. دوره «SEO/GEO/AEO بین المللی + فارسی با AI» و MCP محسن طاوسی از اوست. با این MCP، همه Skill های سئوی او (تحقیق کلمات کلیدی، صفحه بندی، هرس صفحات، تولید محتوا، عنوان سئو، دیسوو، رپورتاژ) روی هوش مصنوعی خود شما در دسترس است.
 
-- [دوره سئو با هوش مصنوعی](https://mohsentavoosi.com/course/seo/)
+- [دوره سئو با هوش مصنوعی](https://mohsentavoosi.com/course/seo/)، آپدیت جدید دوره جامع سئو
 - [Skill های سئو و MCP](https://mohsentavoosi.com/l/skills/)
 - [Skill رایگان آنبوردینگ پروژه سئو](https://mohsentavoosi.com/p/onboarding/)
+- [افزونه رایگان لینک سازی داخلی خودکار وردپرس](https://mohsentavoosi.com/p/wordpress-auto-internal-links/)
+- [درباره محسن طاوسی](https://mohsentavoosi.com/about/)
 
 </div>
 
